@@ -1,6 +1,8 @@
 # Singapore landmarks in 3D
 
-An interactive map of Singapore. Click a landmark to fly into a stylised 3D model of it, then orbit, zoom and switch between day, dusk and night.
+An interactive map made for a summer camp orientation, where foreign students travel around Singapore virtually within a fixed time.
+
+Students pick landmarks on the map, use the MRT and driving times between them to plan their route, and explore each stop as a 3D model.
 
 **Live site:** https://tobygu122.github.io/singapore-landmarks-3d/
 
@@ -12,7 +14,8 @@ Marina Bay, Gardens by the Bay, Chinatown, Kampong Glam, Botanic Gardens, Sentos
 
 - Click a red marker, or a name in the list, to open its 3D model.
 - Hover a name in the list to see the nearest MRT station and MRT and driving times.
-- Inside a model, drag to orbit and scroll or pinch to zoom. Some places have buttons for closer views.
+- Inside a model, drag to orbit, scroll or pinch to zoom, and switch between day, dusk and night. Some places have buttons for closer views.
+- The map does not keep time or add up journeys, so the time limit is run separately.
 
 ## Running it locally
 
@@ -20,6 +23,6 @@ Everything is in `index.html`. Open it in a browser with an internet connection,
 
 ## Notes
 
-The models are stylised and their layouts approximate. Travel times are estimates.
+The models are stylised and their layouts approximate. Travel times are estimates for the activity, not for planning real journeys.
 
 Built with [Claude Code](https://claude.com/claude-code).
